@@ -1,0 +1,36 @@
+FirstShot — Schießsport-Auswertung & Anlagen-Emulation
+Copyright (c) 2026 Tobias Ramforth. Alle Rechte vorbehalten.
+
+PROPRIETÄRE SOFTWARE
+
+1. Diese Software einschließlich Quellcode, Objektcode, Dokumentation, Konfigurations- und
+   Mediendateien (zusammen „Software“) ist urheberrechtlich geschützt und ausschließliches
+   Eigentum von Tobias Ramforth (nachfolgend „Rechteinhaber“).
+
+2. Nutzungsrechte an der Software werden ausschließlich durch eine gesonderte schriftliche
+   Vereinbarung mit dem Rechteinhaber eingeräumt. Ohne eine solche Vereinbarung ist es nicht
+   gestattet, die Software ganz oder teilweise
+     a) zu vervielfältigen, zu verbreiten, zu vermieten, zu verleihen oder öffentlich
+        zugänglich zu machen,
+     b) zu bearbeiten, zu übersetzen oder sonst umzuarbeiten,
+     c) zu dekompilieren, zu disassemblieren oder auf andere Weise zurückzuentwickeln,
+     d) Dritten Unterlizenzen oder sonstige Rechte daran einzuräumen,
+   soweit dies nicht nach den §§ 69d und 69e UrhG zwingend erlaubt ist.
+
+3. Die Einsichtnahme in den Quellcode, etwa über ein öffentlich zugängliches Repository,
+   begründet keine Nutzungsrechte.
+
+4. Urheberrechtsvermerke, Markenzeichen und sonstige Rechtehinweise dürfen nicht entfernt
+   oder verändert werden.
+
+5. Soweit gesetzlich zulässig, wird die Software ohne Gewähr bereitgestellt. Der Rechteinhaber
+   haftet nur für Vorsatz und grobe Fahrlässigkeit sowie nach zwingenden gesetzlichen
+   Vorschriften, insbesondere bei Verletzung von Leben, Körper oder Gesundheit und nach dem
+   Produkthaftungsgesetz.
+
+6. Bestandteile Dritter (Open-Source-Bibliotheken) unterliegen ihren jeweiligen Lizenzen;
+   diese gehen für den betreffenden Bestandteil vor. Siehe THIRD-PARTY-NOTICES.md.
+
+7. Es gilt das Recht der Bundesrepublik Deutschland.
+
+Anfragen zu Nutzungsrechten: tobias@ramforth.com
