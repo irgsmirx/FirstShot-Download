@@ -47,10 +47,10 @@ Der angezeigte Wert muss mit dem in `FirstShot-Setup.exe.sha256` übereinstimmen
 
 ## Testversion und Lizenz
 
-- **Ohne Lizenzschlüssel** stehen alle Funktionen zur Verfügung. Ausdrucke, Anzeigetafel und öffentliche Seiten tragen dann den
-  Hinweis „Testversion“.
+- **Ohne Lizenzschlüssel** dürfen Sie FirstShot als Testversion nutzen, mit allen Funktionen. Ausdrucke, Anzeigetafel und
+  öffentliche Seiten tragen dann den Hinweis „Testversion“.
 - **Mit Lizenzschlüssel** steht dort „Lizenziert für“ und Ihr Vereinsname.
-- Eine Lizenz ist dauerhaft nutzbar und enthält Updates für den vereinbarten Zeitraum.
+- Eine Lizenz ist dauerhaft nutzbar und enthält Updates für den im Lizenzschlüssel genannten Zeitraum.
 - Den Schlüssel tragen Sie in FirstShot unter **Einstellungen → 📜 Lizenz** ein. Die Prüfung läuft auf Ihrem PC, ohne Internet.
 
 Anfragen zu Lizenzen und Nutzungsrechten richten Sie bitte an die Adresse in der [LICENSE](LICENSE).
