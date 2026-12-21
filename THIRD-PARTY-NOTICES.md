@@ -14,15 +14,15 @@ dieser Datei.
 | Komponente | Version | Lizenz | Copyright |
 |---|---|---|---|
 | .NET Runtime, ASP.NET Core, Entity Framework Core, System.IO.Ports, System.Security.Cryptography.Pkcs | 10.0 | MIT | © .NET Foundation and Contributors / Microsoft Corporation |
-| Microsoft.AspNetCore.Authentication.JwtBearer | 10.0.13 | MIT | © .NET Foundation and Contributors |
-| Microsoft.Extensions.Hosting.WindowsServices (inkl. Microsoft.Extensions.Logging.EventLog, System.ServiceProcess.ServiceController, System.Diagnostics.EventLog) | 10.0.13 | MIT | © .NET Foundation and Contributors |
+| Microsoft.AspNetCore.Authentication.JwtBearer | 10.0.16 | MIT | © .NET Foundation and Contributors |
+| Microsoft.Extensions.Hosting.WindowsServices (inkl. Microsoft.Extensions.Logging.EventLog, System.ServiceProcess.ServiceController, System.Diagnostics.EventLog) | 10.0.16 | MIT | © .NET Foundation and Contributors |
 | ASP.NET Core SignalR JavaScript-Client (`wwwroot/js/lib/signalr.min.js`, `wwwroot-ta/js/lib/signalr.min.js`) | — | MIT | © .NET Foundation and Contributors |
-| Npgsql, Npgsql.EntityFrameworkCore.PostgreSQL | 9.0 / 10.0.3 | [PostgreSQL License](https://www.npgsql.org/license.html) | © The Npgsql Development Team |
+| Npgsql, Npgsql.EntityFrameworkCore.PostgreSQL | 10.0.4 | [PostgreSQL License](https://www.npgsql.org/license.html) | © The Npgsql Development Team |
 | BCrypt.Net-Next | 4.2.0 | MIT | © 2006–2021 Chris McKee, Ryan D. Emerle, Damien Miller |
 | PDFsharp | 6.2.4 | MIT | © empira Software GmbH |
 | LettuceEncrypt | 1.3.3 | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | © Nate McMaster |
-| OpenCvSharp4 (inkl. `runtime.win`, `official.runtime.linux-x64`) | 4.13.0.20260627 | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | © 2008–2026 shimat |
-| OpenCV (native Bibliotheken in den OpenCvSharp-Runtime-Paketen) | 4.13 | [Apache License 2.0](https://github.com/opencv/opencv/blob/4.x/LICENSE) | © OpenCV-Team und Mitwirkende; enthält Bibliotheken Dritter (u. a. libjpeg-turbo, libpng, libtiff, libwebp, zlib) mit eigenen Lizenzen, siehe OpenCV-Lizenzverzeichnis |
+| OpenCvSharp4 (inkl. `runtime.win`, `official.runtime.linux-x64`) | 4.14.0.20261127 | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | © 2008–2026 shimat |
+| OpenCV (native Bibliotheken in den OpenCvSharp-Runtime-Paketen) | 4.14 | [Apache License 2.0](https://github.com/opencv/opencv/blob/4.x/LICENSE) | © OpenCV-Team und Mitwirkende; enthält Bibliotheken Dritter (u. a. libjpeg-turbo, libpng, libtiff, libwebp, zlib) mit eigenen Lizenzen, siehe OpenCV-Lizenzverzeichnis |
 | qrcode-generator (`wwwroot/js/lib/qrcode.min.js`, `wwwroot-ta/js/lib/qrcode.min.js`) | — | MIT | © 2009 Kazuhiko Arase |
 
 ## Installer (FirstShot-Setup.exe)
@@ -35,7 +35,7 @@ Der Windows-Installer enthält zusätzlich zu den Laufzeitkomponenten oben:
 | Bibliotheken der PostgreSQL-Binärdateien: OpenSSL, ICU, libxml2, libxslt, zlib, LZ4, Zstandard, libcurl, libwinpthread, GNU libiconv, GNU gettext (libintl) | wie von EDB geliefert | u. a. Apache License 2.0, Unicode License, MIT, zlib, BSD; libiconv und libintl: GNU LGPL 2.1 (Texte: `pgsql\commandlinetools_3rd_party_licenses.txt`) | jeweilige Rechteinhaber |
 | Microsoft Visual C++ 2015–2022 Redistributable (x64), `vc_redist.x64.exe` — unverändert mitgeliefert, nur bei fehlender oder älterer Laufzeit still installiert; bleibt bei der Deinstallation von FirstShot erhalten | 14.44.35211 | Microsoft Software License Terms (Lizenzbedingungen von Visual Studio, verteilbarer Code); Lizenztext im Installationsprogramm | © Microsoft Corporation |
 | Windows Forms, System.ServiceProcess.ServiceController (.NET) | 10.0 | MIT | © .NET Foundation and Contributors |
-| Npgsql | 10.0.3 | [PostgreSQL License](https://www.npgsql.org/license.html) | © The Npgsql Development Team |
+| Npgsql | 10.0.4 | [PostgreSQL License](https://www.npgsql.org/license.html) | © The Npgsql Development Team |
 
 Die LGPL-Bibliotheken (libiconv, libintl) werden unverändert als eigenständige DLLs mitgeliefert und
 können ausgetauscht werden. Den Quellcode gibt es bei den Projekten (https://www.gnu.org/software/libiconv/,
